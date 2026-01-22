@@ -7,8 +7,8 @@
 
         <h2>Javascript Array Sort</h2>
         <p>Click the button to sort the array in ascending order.</p>
-        <button oncilick="ascending()">Ascending orders</button>
-        <button oncilick="descending()">descending orders</button>
+        <button onclick="ascending()">Ascending orders</button>
+        <button onclick="descending()">descending orders</button>
         <p id="result"></p>
         <script>
             var points = [40,100,1,5,25,10];
@@ -23,6 +23,8 @@
             points.sort(function(a,b) {
                 return b - a;
         });
+        document.getElementById("result").innerHTML = points;
+    }
         </script>
      </body>
 </html>
